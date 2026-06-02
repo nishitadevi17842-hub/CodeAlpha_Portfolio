@@ -1,39 +1,50 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Calculator</title>
+    <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="calculator">
-    <input type="text" id="display" readonly>
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-    <div class="buttons">
-        <button onclick="clearDisplay()">C</button>
-        <button onclick="append('/')">÷</button>
-        <button onclick="append('*')">×</button>
-        <button onclick="append('-')">-</button>
+<header>
+    <h1>Nishita Devi</h1>
+    <p>Web Developer | Student</p>
+</header>
 
-        <button onclick="append('7')">7</button>
-        <button onclick="append('8')">8</button>
-        <button onclick="append('9')">9</button>
-        <button onclick="append('+')">+</button>
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Engineering student passionate about Web Development.</p>
+</section>
 
-        <button onclick="append('4')">4</button>
-        <button onclick="append('5')">5</button>
-        <button onclick="append('6')">6</button>
-        <button onclick="calculate()">=</button>
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+</section>
 
-        <button onclick="append('1')">1</button>
-        <button onclick="append('2')">2</button>
-        <button onclick="append('3')">3</button>
+<section id="projects">
+    <h2>Projects</h2>
 
-        <button onclick="append('0')">0</button>
-        <button onclick="append('.')">.</button>
+    <div class="card">
+        <h3>SmartStay+</h3>
+        <p>Hotel, Food and Restaurant Management System.</p>
     </div>
-</div>
+</section>
 
-<script src="script.js"></script>
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: yourmail@gmail.com</p>
+</section>
+
 </body>
 </html>
